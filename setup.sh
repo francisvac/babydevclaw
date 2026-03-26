@@ -6,7 +6,7 @@
 set -euo pipefail
 
 REMOTE="agent1@10.0.0.231"
-REPO_NAME="claw"
+REPO_NAME="babydevclaw"
 
 echo "=== Baby Tracker Remote Setup ==="
 echo "Target: $REMOTE"

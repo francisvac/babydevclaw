@@ -49,7 +49,7 @@ export GMAIL_APP_PASSWORD="xxxx xxxx xxxx xxxx"
 export GMAIL_SENDER="fvachaparambil@gmail.com"
 export GMAIL_RECIPIENT="francisvac@gmail.com"
 export GMAIL_FEEDBACK_SENDER="francisvac@gmail.com"
-export BABY_DATA_DIR="$HOME/claw/data"
+export BABY_DATA_DIR="$HOME/babydevclaw/data"
 EOF
 chmod 600 ~/.env
 ```
@@ -65,7 +65,7 @@ SSH into the remote server and test:
 ```bash
 ssh agent1@10.0.0.231
 source ~/.env
-cd ~/claw
+cd ~/babydevclaw
 
 # Test reading feedback emails
 python scripts/read_feedback.py --days 7

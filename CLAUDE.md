@@ -28,7 +28,7 @@ references/email-setup.md           ← Gmail credential setup instructions
 .claude/skills/deploy/              ← Deploy to agent1@10.0.0.231 skill
 ```
 
-**On the remote server**, the repo is cloned to `~/claw`. All paths are relative to that directory.
+**On the remote server**, the repo is cloned to `~/babydevclaw`. All paths are relative to that directory.
 
 ---
 
@@ -42,7 +42,7 @@ source ~/.env
 # GMAIL_SENDER        — fvachaparambil@gmail.com (sender)
 # GMAIL_RECIPIENT     — francisvac@gmail.com (morning email recipient)
 # GMAIL_FEEDBACK_SENDER — francisvac@gmail.com (feedback email sender)
-# BABY_DATA_DIR       — ~/claw/data (where baby-memory.json lives)
+# BABY_DATA_DIR       — ~/babydevclaw/data (where baby-memory.json lives)
 ```
 
 See `references/email-setup.md` for how to create a Gmail App Password.

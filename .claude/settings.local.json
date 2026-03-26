@@ -8,13 +8,15 @@
       "Bash(grep -E \"\\\\.\\(md|yaml|json|toml\\)$\")",
       "Bash(find '/Users/fracker/Library/Application Support/Claude' -name SKILL.md -path *baby-tracker*)",
       "Bash(find '/Users/fracker/Library/Application Support/Claude' -name developmental-guide.md -path *baby-tracker*)",
-      "Bash(cp /Users/fracker/Baby/baby-memory.json /Users/fracker/dev/claw/data/baby-memory.json)",
-      "Bash(cp /Users/fracker/Baby/journal/2026-03-25.md /Users/fracker/dev/claw/data/journal/2026-03-25.md)",
-      "Bash(chmod +x /Users/fracker/dev/claw/setup.sh)",
-      "Bash(chmod +x /Users/fracker/dev/claw/scripts/send_email.py)",
-      "Bash(chmod +x /Users/fracker/dev/claw/scripts/read_feedback.py)",
+      "Bash(cp /Users/fracker/Baby/baby-memory.json /Users/fracker/dev/babydevclaw/data/baby-memory.json)",
+      "Bash(cp /Users/fracker/Baby/journal/2026-03-25.md /Users/fracker/dev/babydevclaw/data/journal/2026-03-25.md)",
+      "Bash(chmod +x /Users/fracker/dev/babydevclaw/setup.sh)",
+      "Bash(chmod +x /Users/fracker/dev/babydevclaw/scripts/send_email.py)",
+      "Bash(chmod +x /Users/fracker/dev/babydevclaw/scripts/read_feedback.py)",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh auth:*)"
     ]
   }
 }

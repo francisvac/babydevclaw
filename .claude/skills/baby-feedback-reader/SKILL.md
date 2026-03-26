@@ -20,7 +20,7 @@ source ~/.env
 ## Phase 2: Fetch feedback emails
 
 ```bash
-cd ~/claw && source ~/.env && python scripts/read_feedback.py --days 1
+cd ~/babydevclaw && source ~/.env && python scripts/read_feedback.py --days 1
 ```
 
 This outputs a JSON array. Each item has:
@@ -69,7 +69,7 @@ For each email body, extract:
 
 ## Phase 4: Update baby-memory.json
 
-Read `~/claw/data/baby-memory.json`.
+Read `~/babydevclaw/data/baby-memory.json`.
 
 1. **Find the most recent daily log entry** (by date). If today's entry doesn't exist yet, find yesterday's.
 

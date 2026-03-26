@@ -15,7 +15,7 @@ Run this every morning at 6am. Follow all phases in order.
 source ~/.env
 ```
 
-Read `~/claw/data/baby-memory.json`. This file contains:
+Read `~/babydevclaw/data/baby-memory.json`. This file contains:
 - `baby` — profile (name, date of birth, birth weight)
 - `daily_logs` — history of previous days
 - `patterns` — accumulated knowledge about what works
@@ -31,7 +31,7 @@ Calculate today's date and Jiggy's exact age:
 Run the feedback reader to pick up any emails from `francisvac@gmail.com` sent **yesterday**:
 
 ```bash
-cd ~/claw && source ~/.env && python scripts/read_feedback.py --days 1
+cd ~/babydevclaw && source ~/.env && python scripts/read_feedback.py --days 1
 ```
 
 The script outputs a JSON array of feedback emails. If feedback exists:
@@ -54,7 +54,7 @@ If no feedback emails are found, proceed with what's already in `baby-memory.jso
 
 Using the baby's current age, the accumulated patterns, and any fresh feedback from Phase 2, generate **5-6 activity recommendations** for today.
 
-Read `~/claw/references/developmental-guide.md` for age-appropriate activities.
+Read `~/babydevclaw/references/developmental-guide.md` for age-appropriate activities.
 
 Each recommendation must include:
 - **Name** — short, memorable title
@@ -132,7 +132,7 @@ Fill in all template placeholders with real content. Do NOT send a template with
 ## Phase 5: Send the email
 
 ```bash
-cd ~/claw && source ~/.env && python scripts/send_email.py --subject "Good morning — Jiggy Day {age_days}: {today_date}" <<'EOF'
+cd ~/babydevclaw && source ~/.env && python scripts/send_email.py --subject "Good morning — Jiggy Day {age_days}: {today_date}" <<'EOF'
 {the HTML email content}
 EOF
 ```
@@ -174,7 +174,7 @@ Write the updated JSON back:
 
 ## Phase 7: Write the journal entry
 
-Save a beautifully formatted markdown file to `~/claw/data/journal/YYYY-MM-DD.md`:
+Save a beautifully formatted markdown file to `~/babydevclaw/data/journal/YYYY-MM-DD.md`:
 
 ```markdown
 # Jiggy's Day — {full_date}

@@ -40,7 +40,7 @@ If push fails (remote ahead), surface the error and stop. Do not force-push.
 ## Phase 3: Pull on the remote
 
 ```bash
-ssh agent1@10.0.0.231 "cd claw && git pull"
+ssh agent1@10.0.0.231 "cd babydevclaw && git pull"
 ```
 
 If `git pull` reports conflicts or errors, surface the full output and stop.
@@ -50,12 +50,12 @@ If `git pull` reports conflicts or errors, surface the full output and stop.
 ## Phase 4: Install Python dependencies on the remote
 
 ```bash
-ssh agent1@10.0.0.231 "cd claw && pip install -r scripts/requirements.txt"
+ssh agent1@10.0.0.231 "cd babydevclaw && pip install -r scripts/requirements.txt"
 ```
 
 If pip is not found, try:
 ```bash
-ssh agent1@10.0.0.231 "cd claw && python3 -m pip install -r scripts/requirements.txt"
+ssh agent1@10.0.0.231 "cd babydevclaw && python3 -m pip install -r scripts/requirements.txt"
 ```
 
 ---
@@ -119,4 +119,4 @@ Deploy complete
 - **Nothing to push** (remote already up to date): skip Phase 2, continue from Phase 3.
 - **SSH unreachable**: report the connection error. Suggest the user check VPN/network to 10.0.0.231.
 - **zeroclaw not found**: try `~/.cargo/bin/zeroclaw` or `./target/release/zeroclaw` on the remote.
-- **Python not in PATH for non-interactive SSH**: try `ssh agent1@10.0.0.231 "cd claw && python3 -m pip ..."`.
+- **Python not in PATH for non-interactive SSH**: try `ssh agent1@10.0.0.231 "cd babydevclaw && python3 -m pip ..."`.
