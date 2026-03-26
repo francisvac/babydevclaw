@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find ~/.claude -name *skill* -o -name *baby*)",
+      "Read(//private/tmp/**)",
+      "Bash(unzip -q /Users/fracker/Baby/baby-tracker.skill)",
+      "Bash(find /Users/fracker/dev/zeroclaw -name CLAUDE.md -o -name zeroclaw*)",
+      "Bash(grep -E \"\\\\.\\(md|yaml|json|toml\\)$\")",
+      "Bash(find '/Users/fracker/Library/Application Support/Claude' -name SKILL.md -path *baby-tracker*)",
+      "Bash(find '/Users/fracker/Library/Application Support/Claude' -name developmental-guide.md -path *baby-tracker*)",
+      "Bash(cp /Users/fracker/Baby/baby-memory.json /Users/fracker/dev/claw/data/baby-memory.json)",
+      "Bash(cp /Users/fracker/Baby/journal/2026-03-25.md /Users/fracker/dev/claw/data/journal/2026-03-25.md)",
+      "Bash(chmod +x /Users/fracker/dev/claw/setup.sh)",
+      "Bash(chmod +x /Users/fracker/dev/claw/scripts/send_email.py)",
+      "Bash(chmod +x /Users/fracker/dev/claw/scripts/read_feedback.py)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

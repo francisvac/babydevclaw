@@ -1,0 +1,4 @@
+# Baby Tracker — Python dependencies
+# All modules used (imaplib, smtplib, email, json) are in the Python standard library.
+# No third-party packages required.
+# This file exists as a placeholder and for future additions (e.g. html parsing, testing).

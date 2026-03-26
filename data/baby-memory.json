@@ -1,0 +1,52 @@
+{
+  "baby": {
+    "name": "Jiggy",
+    "date_of_birth": "2026-03-17",
+    "time_of_birth": null,
+    "birth_weight_kg": 3.9,
+    "birth_length_cm": null,
+    "notes": "Birth weight approximately 8-9 lbs (estimated ~3.9 kg)"
+  },
+  "daily_logs": [
+    {
+      "date": "2026-03-25",
+      "age_days": 8,
+      "feeding": "Gassy after feeds; extra burping needed. Takes vitamin D with night feed.",
+      "sleep": "Good afternoon nap. Sleeps longer when warm. Currently has two layers; may need a thin third layer at 72°F.",
+      "activities_done": [
+        {"name": "Indirect sunlight", "response": "Part of morning routine", "notes": "Done in the morning regularly"},
+        {"name": "Contrast cards", "response": "Engaged", "notes": "Done in the evening"},
+        {"name": "Reading a book", "response": "Part of nighttime routine", "notes": "Done at night before bed"},
+        {"name": "Tummy time", "response": "Enjoys it", "notes": "Jiggy likes tummy time"},
+        {"name": "Face tracking", "response": "Starting to track parent's face", "notes": "Early visual tracking emerging"}
+      ],
+      "milestones": [
+        "Beginning to track faces visually",
+        "Enjoys tummy time"
+      ],
+      "health_notes": "Gassy after feeds — needs extra burping. Sleep seems temperature-sensitive (longer naps when warmer). Two layers at 72°F, considering adding a thin third layer.",
+      "parent_feedback": {
+        "went_well": "Good afternoon nap, tummy time going well, face tracking emerging",
+        "challenges": "Gas after feeds, figuring out optimal layering for sleep temperature",
+        "want_to_try": "Sponge bath, extra burping techniques"
+      },
+      "recommended_activities": [
+        {"name": "Morning Sunlight & Gentle Wake-Up", "domain": "sensory/circadian", "description": "Continue indirect sunlight routine with added narration"},
+        {"name": "Sponge Bath Sensory Time", "domain": "sensory/bonding", "description": "Warm sponge bath with narration and gentle touch"},
+        {"name": "Anti-Gas Tummy Massage & Bicycle Legs", "domain": "motor/comfort", "description": "Clockwise tummy massage and gentle bicycle leg movements after feeds"},
+        {"name": "Tummy Time with Face Tracking", "domain": "motor/visual", "description": "Tummy time combined with face-to-face engagement to encourage tracking"},
+        {"name": "Evening Contrast Cards with Slow Tracking", "domain": "visual/cognitive", "description": "Slow horizontal movement of contrast cards to build on tracking skills"},
+        {"name": "Bedtime Book & Vitamin D", "domain": "language/bonding", "description": "Continue nighttime reading routine with vitamin D"}
+      ],
+      "weight_kg": null,
+      "length_cm": null
+    }
+  ],
+  "patterns": {
+    "activities_that_work_well": ["Tummy time", "Contrast cards", "Indirect morning sunlight", "Nighttime reading"],
+    "activities_to_avoid_or_modify": [],
+    "sleep_tendencies": "Sleeps longer when warm. Temperature-sensitive — may need an extra thin layer at 72°F. Good afternoon naps.",
+    "feeding_notes": "Gassy after feeds. Takes vitamin D with night feed. Extra burping techniques needed.",
+    "general_observations": "Jiggy is beginning to track faces visually. Enjoys tummy time. Parent finds having a daily plan helpful."
+  }
+}
