@@ -18,6 +18,7 @@ Environment variables (loaded from ~/.env by the caller):
 """
 import argparse
 import email
+import email.message
 import imaplib
 import json
 import os
